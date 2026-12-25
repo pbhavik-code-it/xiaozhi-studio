@@ -1,0 +1,10 @@
+gradio>=5.23.1
+gradio_client>=1.8.0
+websockets
+yt-dlp
+imageio-ffmpeg
+pillow
+numpy
+opencv-python-headless
+fastapi
+uvicorn
